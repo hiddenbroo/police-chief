@@ -1,1 +1,10 @@
-{"name":"Police Chief — City Police Simulator","short_name":"Police Chief","start_url":"./","display":"standalone","background_color":"#101a27","theme_color":"#142333","lang":"ru","icons":[]}
+{
+  "name": "Police Town",
+  "short_name": "Police Town",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f3f5ed",
+  "theme_color": "#72c7e5",
+  "lang": "ru",
+  "icons": []
+}
